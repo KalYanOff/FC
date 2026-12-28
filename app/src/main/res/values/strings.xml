@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Family Guard</string>
+    <string name="accessibility_description">Проверяет адреса сайтов в браузерах и блокирует домены из списка фильтрации. Обработка выполняется на устройстве.</string>
+</resources>
